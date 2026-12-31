@@ -10,7 +10,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&amp;family=Azeret+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&amp;family=Inter:opsz,wght@14..32,300..800&amp;family=Azeret+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
 /* mc:tokens */
 :root{
@@ -45,6 +45,7 @@
   --blind-k:       oklch(1.00 0.000 0 / 0.85);
   --sheet-neg:     oklch(0.98 0.015 332.2 / 0.05);
   --serif:         'Inter', system-ui, sans-serif;
+  --display:       'Unbounded', 'Inter', system-ui, sans-serif;
   --sans:          'Inter', system-ui, sans-serif;
   --mono:          'Azeret Mono', ui-monospace, monospace;
   --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -162,8 +163,10 @@ footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 2
 /* prospectus: numbered sections under double-ruled folio lines; halves run to the viewport edge */
 body{font-optical-sizing:auto}
 h1,h2,h3{font-weight:800;letter-spacing:-.032em;line-height:1.04;font-variation-settings:"opsz" 32;text-wrap:balance}
-h1{font-size:clamp(2.5rem,5vw,4.1rem)}
-h2{font-size:clamp(1.9rem,3.4vw,2.9rem)}
+h1,h2{font-family:var(--display);font-weight:600;letter-spacing:-.025em;line-height:1.14}
+h1{font-size:clamp(1.45rem,2.5vw,2.2rem);font-weight:400;line-height:1.3}
+.h-lead{display:block;font-size:clamp(3rem,5.8vw,4.9rem);font-weight:700;letter-spacing:-.045em;line-height:1;color:var(--accent);margin-bottom:14px;white-space:nowrap}
+h2{font-size:clamp(1.5rem,2.7vw,2.3rem)}
 h3{letter-spacing:-.018em}
 main>section{padding:clamp(52px,6vw,80px) 0}
 main>section.split,main>section.hero,main>section.science,main>section.strategy{padding:0}
@@ -191,10 +194,14 @@ main>section.split,main>section.hero,main>section.science,main>section.strategy{
 .nav-links .btn .arw{display:none}
 
 /* hero: the cover sheet. left = title page, right = plum plate with the causal network */
-.cover{display:grid;grid-template-columns:1fr 1fr;min-height:600px}
+.cover{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.cover.sec-dark{background-color:var(--deep);background-image:radial-gradient(ellipse 34% 58% at 70% 36%,oklch(0.42 0.14 340 / .85),transparent 72%),radial-gradient(ellipse 36% 60% at 96% 92%,oklch(0.34 0.11 300 / .6),transparent 72%),repeating-linear-gradient(to bottom,var(--sheet-neg) 0 1px,transparent 1px 28px)}
+.cover .btn-primary{background:var(--accent);border-color:var(--accent);color:var(--deep-2)}
+.cover .btn-primary:hover{background:var(--accent-lt);border-color:var(--accent-lt)}
+.cover :focus-visible{outline-color:var(--accent-lt)}
 .cover-copy{padding:clamp(40px,4.6vw,64px) 48px 48px max(22px,100% - 570px);align-self:center}
 .cover-copy h1{margin-bottom:22px}
-.cover-art{position:relative;background-color:var(--deep);background-image:radial-gradient(ellipse 62% 56% at 30% 34%,oklch(0.42 0.14 340 / .85),transparent 70%),radial-gradient(ellipse 70% 60% at 82% 88%,oklch(0.34 0.11 300 / .6),transparent 72%);display:flex;flex-direction:column;justify-content:center;padding:28px 34px 18px;min-width:0}
+.cover-art{position:relative;display:flex;flex-direction:column;justify-content:center;padding:28px 34px 18px;min-width:0}
 .graph{width:100%;height:auto;max-height:540px;margin:0 auto}
 .g-corr line{stroke:oklch(0.92 0.03 332 / .22);stroke-width:1.3}
 .g-cause{stroke:var(--accent);stroke-width:4;stroke-linecap:round}
@@ -212,8 +219,8 @@ main>section.split,main>section.hero,main>section.science,main>section.strategy{
 .pause{margin-left:auto;min-height:44px;min-width:76px;padding:0 14px;background:none;border:1px solid var(--line-d);border-radius:8px;color:#fff;font-family:var(--mono);font-size:.76rem}
 .pause:hover{border-color:var(--accent-lt)}
 .summary{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:3px double var(--ink)}
-.summary div{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:24px 22px 24px 0;border-top:3px double var(--ink)}
-.summary dt{font-weight:800;font-size:clamp(2.6rem,4.6vw,3.9rem);letter-spacing:-.045em;line-height:1;color:var(--accent-ink);font-variation-settings:"opsz" 32}
+.summary div{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start;padding:28px 34px 26px 0;border-top:3px double var(--ink)}
+.summary dt{font-family:var(--display);font-weight:700;font-size:clamp(3rem,5.6vw,4.8rem);letter-spacing:-.05em;line-height:1;color:var(--accent-ink)}
 .summary dd{font-size:.92rem;line-height:1.45;color:var(--text)}
 
 /* platform */
@@ -244,7 +251,7 @@ main>section.split,main>section.hero,main>section.science,main>section.strategy{
 /* commercial */
 .pharma .lead{color:oklch(0.9 0.025 332)}
 .deals{display:grid;grid-template-columns:1fr 1fr;gap:52px}
-.deal h3{display:flex;align-items:baseline;gap:14px;font-size:clamp(5.4rem,11vw,9.4rem);line-height:.9;color:var(--accent);letter-spacing:-.06em}
+.deal h3{display:flex;align-items:baseline;gap:14px;font-family:var(--display);font-weight:700;font-size:clamp(4.6rem,9vw,7.6rem);line-height:.9;color:var(--accent);letter-spacing:-.06em}
 .deal h3 span{font-size:clamp(1.4rem,2.4vw,2rem);letter-spacing:.02em;color:#fff}
 .rank{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:end;margin-bottom:22px}
 .who{font-size:1.15rem;font-weight:600;line-height:1.4;color:#fff!important;padding-bottom:2px}
@@ -253,7 +260,7 @@ main>section.split,main>section.hero,main>section.science,main>section.strategy{
 .terms dd{font-size:.96rem;color:oklch(0.93 0.015 332)}
 .ledger{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:36px;border-top:3px double oklch(0.98 0.015 332 / .45)}
 .ledger>div{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding-top:28px}
-.ledger .fig{font-weight:800;font-size:clamp(2.4rem,4vw,3.5rem);letter-spacing:-.04em;line-height:1;color:#fff;font-variation-settings:"opsz" 32}
+.ledger .fig{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,3.2vw,2.8rem);letter-spacing:-.04em;line-height:1;color:#fff}
 .ledger p+p{font-size:.92rem}
 
 /* data and science */
@@ -261,7 +268,7 @@ main>section.split,main>section.hero,main>section.science,main>section.strategy{
 .net-half img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:18px 18px 44px}
 .net-half figcaption{position:absolute;left:max(22px,100% - 570px);right:22px;bottom:14px;font-size:.78rem;color:var(--text-mid)}
 .bigline{border-top:3px double var(--line);border-bottom:3px double var(--line);padding:18px 0;margin:20px 0;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
-.bigline b{font-weight:800;font-size:clamp(2.8rem,5vw,4.2rem);letter-spacing:-.045em;line-height:1;color:var(--accent-ink);font-variation-settings:"opsz" 32}
+.bigline b{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,3.8vw,3.3rem);letter-spacing:-.05em;line-height:1;color:var(--accent-ink)}
 .logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:26px}
 .logos img{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 18px;height:84px;width:auto}
 .tm{font-size:.76rem;color:var(--text-mid);margin-top:10px!important}
@@ -314,8 +321,9 @@ main>section.split,main>section.hero,main>section.science,main>section.strategy{
 table.fin{min-width:560px}
 table.fin thead th:not(:first-child){text-align:right;font-family:var(--mono);font-size:.78rem}
 table.fin tbody th{font-weight:500;color:var(--text)}
-table.fin th,table.fin td{padding:16px 14px}
-table.fin tbody th{white-space:nowrap}
+table.fin th,table.fin td{padding:15px 10px}
+table.fin{font-size:.9rem}
+table.fin tbody th{white-space:normal}
 table.fin td.num{white-space:nowrap}
 .under{margin-top:16px;font-size:.92rem;color:var(--text-mid)}
 .listing{border-top:3px double var(--ink)}
@@ -356,19 +364,21 @@ ol.sources li:target{background:oklch(0.98 0.02 332 / .1);color:#fff}
 }
 @media (max-width:1040px){
   .nav-links{gap:14px} .nav-links a:not(.btn){font-size:.8rem}
+  .fin-grid2{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:900px){
   .split,.cover,.head-row,.deals,.ledger,.case-grid,.fin-grid2,.values{grid-template-columns:minmax(0,1fr)}
   .nav-links{gap:2px} .nav-links a:not(.btn){font-size:.92rem}
   .head-row{gap:14px;margin-bottom:28px}
   .cover{min-height:0}
+  .cover.sec-dark{background-image:radial-gradient(ellipse 90% 26% at 45% 82%,oklch(0.42 0.14 340 / .85),transparent 72%),repeating-linear-gradient(to bottom,var(--sheet-neg) 0 1px,transparent 1px 28px)}
   .copy-l,.copy-r,.cover-copy,.quote,.contact-in{padding:44px 22px}
   .cover-art{padding:22px 16px 14px}
   .art-half{order:0;padding:36px 22px}
   .net-half{min-height:0;aspect-ratio:1254/1180}
   .net-half figcaption{left:22px}
   .summary{grid-template-columns:minmax(0,1fr)}
-  .summary div{grid-template-columns:minmax(108px,auto) 1fr;padding:18px 0}
+  .summary div{grid-template-columns:minmax(0,1fr);gap:8px;padding:20px 0}
   .summary div+div{border-top-width:1px;border-top-style:solid}
   .deals,.case-grid{gap:36px}
   .ledger{gap:8px}
@@ -381,7 +391,7 @@ ol.sources li:target{background:oklch(0.98 0.02 332 / .1);color:#fff}
 @media (max-width:560px){
   .ledger>div{grid-template-columns:minmax(0,1fr);gap:8px}
   .rank{gap:18px}
-  .rank h3{font-size:4.6rem}
+  .rank h3{font-size:4rem}
   .rank h3 span{font-size:1.2rem}
   .rank{grid-template-columns:minmax(0,1fr);gap:12px}
   table.fin{min-width:440px;font-size:.82rem}
@@ -438,14 +448,14 @@ body>footer{background-color:var(--deep-2);background-image:repeating-linear-gra
 <main id="main" tabindex="-1">
 
 <section id="hero" class="hero sec-white">
-  <div class="cover">
+  <div class="cover sec-dark">
     <div class="cover-copy">
       <p class="folio">Nasdaq: BFRG and BFRGW <span>Gaithersburg, Maryland</span></p>
-      <h1>Causal AI that looks for what may be driving disease</h1>
+      <h1><span class="h-lead">Causal AI</span> that looks for what may be driving disease</h1>
       <p class="lead">BullFrog AI turns complex biological and clinical data into drug target candidates and patient subgroups. In 2026 it announced commercial agreements with a top&nbsp;5 and a top&nbsp;15 global pharmaceutical <span class="nw">company.<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-2">2</a><span class="sep">,</span><a href="#fn-3">3</a></sup></span></p>
       <div class="cta">
         <a class="btn btn-primary" href="https://d1io3yog0oux5.cloudfront.net/_281c2c0fdc1ad69c7ed98dfbd80957f1/bullfrogai/db/2639/25127/pdf/BFRG_Corporate_Presentation_December_2026_%282026.12.28%29_FINAL.pdf?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=hero">View Investor Presentation <span class="arw">&rarr;</span></a>
-        <a class="btn btn-ghost" href="https://ir.bullfrogai.com/financials/financial-results?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=hero">Explore Quarterly Results</a>
+        <a class="btn btn-ghost-light" href="https://ir.bullfrogai.com/financials/financial-results?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=hero">Explore Quarterly Results</a>
       </div>
     </div>
     <figure class="cover-art">
@@ -520,7 +530,7 @@ body>footer{background-color:var(--deep-2);background-image:repeating-linear-gra
     <figure class="half net-half"><img src="img/network.jpg" alt="Network graphic of dense purple node clusters joined by fine links" width="1254" height="1103" loading="lazy"><figcaption>Network graphic published on the company's investor relations site</figcaption></figure>
     <div class="half copy-r">
       <p class="folio">&sect; 3 <span>Data and science</span></p>
-      <h2>Johns Hopkins technology, brain-tissue data</h2>
+      <h2>Johns Hopkins technology, <span class="nw">brain-tissue</span> data</h2>
       <p>bfLEAP rests on technology originally developed at the Johns Hopkins University Applied Physics Laboratory. BullFrog AI holds an exclusive worldwide license, and its annual report lists three granted U.S. patents under it, expiring in 2037 and 2038.<sup class="fn"><a href="#fn-8">8</a></sup></p>
       <p class="bigline"><b>2,800+</b> <span>human brain samples across datasets the company accesses, covering major depressive disorder, schizophrenia and bipolar disorder.<sup class="fn"><a href="#fn-1">1</a></sup></span></p>
       <p>Since September 2023 the company has partnered with the Lieber Institute for Brain Development, mining its transcriptomic, genomic, DNA methylation, cell-line, clinical and imaging data.<sup class="fn"><a href="#fn-8">8</a></sup> BullFrog AI also offers its technology through Scientist.com, a marketplace for scientific research services.<sup class="fn"><a href="#fn-9">9</a></sup></p>
