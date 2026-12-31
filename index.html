@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>BullFrog AI Holdings, Inc. (Nasdaq: BFRG) | Investor Relations Concept</title>
+<meta name="description" content="An independent design concept for the BullFrog AI (Nasdaq: BFRG) investor relations page. Not affiliated with BullFrog AI Holdings, Inc.; the official IR site is https://ir.bullfrogai.com/.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&amp;family=Azeret+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#40003b,#ff6720,#003c71" --strategy committed  (committed)
+     accent   #ff6720 oklch(0.698 0.200 41.4)
+     accent-2 #003c71 oklch(0.355 0.106 252.2)
+     deep     #40003b oklch(0.257 0.115 332.2)
+     measured: white on --accent-ink 7.59:1, --accent-ink on --paper 7.36:1, --text-mid on --tint 5.70:1 */
+  --H: 332.2; --Hn: 332.2;
+  --accent:        oklch(0.698 0.200 41.4); /* bright: fills on light stock; text only on dark where --check proves >= 4.5; real */
+  --accent-lo:     oklch(0.698 0.200 41.4 / 0.14);
+  --accent-lt:     oklch(0.86 0.079 41.4); /* bright accent ON dark surfaces */
+  --accent-ink:    oklch(0.46 0.140 41.4); /* TEXT, links, primary-button background */
+  --accent-ink-d:  oklch(0.40 0.122 41.4); /* hover */
+  --accent-2:      oklch(0.78 0.114 252.2); /* derived L0.78 */
+  --accent-2-lt:   oklch(0.86 0.070 252.2);
+  --accent-2-ink:  oklch(0.46 0.107 252.2);
+  --ink:           oklch(0.26 0.030 332.2); /* headings */
+  --deep:          oklch(0.25 0.080 332.2); /* permanently dark band */
+  --deep-2:        oklch(0.18 0.064 332.2); /* gravest band / footer */
+  --paper:         oklch(0.99 0.004 332.2);
+  --card:          oklch(0.996 0.002 332.2);
+  --tint:          oklch(0.965 0.020 332.2); /* .sec-tint band, concept note, card interiors */
+  --tint-2:        oklch(0.91 0.035 332.2); /* borders, ghost outlines, the darker of two light bands */
+  --text:          oklch(0.31 0.030 332.2);
+  --text-mid:      oklch(0.49 0.030 332.2);
+  --line:          oklch(0.30 0.010 332.2 / 0.13);
+  --line-d:        oklch(0.98 0.015 332.2 / 0.14);
+  /* surface-slot defaults (foundation surface block); retune in surface.css */
+  --sheet-edge:    oklch(0.40 0.122 41.4 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.015 332.2 / 0.05);
+  --serif:         'Inter', system-ui, sans-serif;
+  --sans:          'Inter', system-ui, sans-serif;
+  --mono:          'Azeret Mono', ui-monospace, monospace;
+  --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:369px){.nav-tick{display:none}}
+/* mc:layer */
+/* prospectus: numbered sections under double-ruled folio lines; halves run to the viewport edge */
+body{font-optical-sizing:auto}
+h1,h2,h3{font-weight:800;letter-spacing:-.032em;line-height:1.04;font-variation-settings:"opsz" 32;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5vw,4.1rem)}
+h2{font-size:clamp(1.9rem,3.4vw,2.9rem)}
+h3{letter-spacing:-.018em}
+main>section{padding:clamp(52px,6vw,80px) 0}
+main>section.split,main>section.hero,main>section.science,main>section.strategy{padding:0}
+.sec-dark{color:oklch(0.9 0.02 332)}
+.sec-dark p{color:oklch(0.9 0.02 332)}
+.fn{font-family:var(--mono);font-size:.62rem;line-height:0;margin-left:2px;white-space:nowrap;letter-spacing:0;font-weight:500}
+.fn a{display:inline-block;line-height:1.3;min-width:12px;text-align:center;padding:1px 3px;color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}
+.fn .sep{color:var(--accent-ink)}
+.sec-dark .fn .sep,.cover-art .fn .sep,.contact-half .fn .sep{color:var(--accent-lt)}
+.sec-dark .fn a,.cover-art .fn a,.contact-half .fn a,footer .fn a{color:var(--accent-lt)}
+.folio{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;color:var(--accent-ink);border-top:3px double currentColor;padding-top:10px;margin-bottom:22px;display:flex;justify-content:space-between;gap:16px;max-width:none}
+.folio span{color:var(--text-mid)}
+.sec-dark .folio{color:var(--accent-lt)} .sec-dark .folio span{color:oklch(0.86 0.03 332)}
+.split{display:grid;grid-template-columns:1fr 1fr}
+.half{min-width:0}
+.copy-l{padding:clamp(48px,5.4vw,72px) 52px clamp(48px,5.4vw,72px) max(22px,100% - 570px)}
+.copy-r{padding:clamp(48px,5.4vw,72px) max(22px,100% - 570px) clamp(48px,5.4vw,72px) 52px}
+.half p+p{margin-top:14px}
+.half h2{margin-bottom:20px}
+.nw{white-space:nowrap}
+.head-row{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:end;margin-bottom:40px}
+.head-row .folio{margin-bottom:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.nav-links{gap:20px}
+.nav-links .btn .arw{display:none}
+
+/* hero: the cover sheet. left = title page, right = plum plate with the causal network */
+.cover{display:grid;grid-template-columns:1fr 1fr;min-height:600px}
+.cover-copy{padding:clamp(40px,4.6vw,64px) 48px 48px max(22px,100% - 570px);align-self:center}
+.cover-copy h1{margin-bottom:22px}
+.cover-art{position:relative;background-color:var(--deep);background-image:radial-gradient(ellipse 62% 56% at 30% 34%,oklch(0.42 0.14 340 / .85),transparent 70%),radial-gradient(ellipse 70% 60% at 82% 88%,oklch(0.34 0.11 300 / .6),transparent 72%);display:flex;flex-direction:column;justify-content:center;padding:28px 34px 18px;min-width:0}
+.graph{width:100%;height:auto;max-height:540px;margin:0 auto}
+.g-corr line{stroke:oklch(0.92 0.03 332 / .22);stroke-width:1.3}
+.g-cause{stroke:var(--accent);stroke-width:4;stroke-linecap:round}
+.g-head{fill:var(--accent)}
+.motif-flow{stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-dasharray:9 120;stroke-dashoffset:9;fill:none;animation:flow 3.4s linear infinite}
+@keyframes flow{0%{stroke-dashoffset:9}70%,100%{stroke-dashoffset:-100}}
+.g-node{fill:var(--accent-lt)}
+.g-other{fill:oklch(0.78 0.05 332 / .75)}
+.g-drv{fill:var(--accent)}
+.motif-ring{fill:none;stroke:var(--accent-lt);stroke-width:2.5;animation:ring 3.4s ease-in-out infinite}
+@keyframes ring{50%{opacity:.25}}
+.cover-art figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-family:var(--mono);font-size:.76rem;color:oklch(0.9 0.02 332);margin-top:8px}
+.k{display:inline-block;width:22px;height:0;border-top:2px solid oklch(0.82 0.04 332);vertical-align:middle;margin-right:8px}
+.k-cause{border-top:4px solid var(--accent)}
+.pause{margin-left:auto;min-height:44px;min-width:76px;padding:0 14px;background:none;border:1px solid var(--line-d);border-radius:8px;color:#fff;font-family:var(--mono);font-size:.76rem}
+.pause:hover{border-color:var(--accent-lt)}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:3px double var(--ink)}
+.summary div{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:24px 22px 24px 0;border-top:3px double var(--ink)}
+.summary dt{font-weight:800;font-size:clamp(2.6rem,4.6vw,3.9rem);letter-spacing:-.045em;line-height:1;color:var(--accent-ink);font-variation-settings:"opsz" 32}
+.summary dd{font-size:.92rem;line-height:1.45;color:var(--text)}
+
+/* platform */
+.art-half{display:flex;align-items:center;justify-content:center;padding:44px max(22px,4vw);background-color:var(--card);background-image:linear-gradient(160deg,var(--card),var(--tint) 140%)}
+.art-in{width:min(500px,100%)}
+.stages{width:100%;height:auto}
+.s-rule{stroke:var(--ink);stroke-width:1.5}
+.s-lab{font-family:var(--mono);font-size:24px;font-weight:500;fill:var(--accent-ink)}
+.s-raw{fill:var(--text-mid);opacity:.62}
+.s-clean{fill:var(--deep)}
+.s-arrow{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.s-link{stroke:var(--text-mid);stroke-width:1.2;opacity:.45}
+.s-cause{stroke:var(--accent);stroke-width:3.5}
+.s-head{fill:var(--accent)}
+.s-node{fill:var(--deep)} .s-drv{fill:var(--accent)}
+.s-row{fill:var(--tint)} .s-top{fill:var(--deep)}
+.s-num{font-family:var(--mono);font-size:22px;fill:var(--ink)} .s-num-top{font-family:var(--mono);font-size:22px;fill:#fff}
+.s-bar{fill:var(--tint-2)} .s-bar.on{fill:var(--accent-lt)}
+.s-dot{fill:var(--tint-2)} .s-dot-on{fill:var(--accent)}
+.art-in figcaption{font-size:.82rem;color:var(--text-mid);margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.clauses{list-style:none;margin-top:28px;counter-reset:c}
+.clauses li{counter-increment:c;display:grid;grid-template-columns:44px 1fr;column-gap:12px;border-top:1px solid var(--line);padding:18px 0}
+.clauses li::before{content:"1." counter(c);font-family:var(--mono);font-size:.82rem;color:var(--accent-ink);padding-top:3px;grid-row:span 2}
+.clauses h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:6px}
+.clauses h3 span{font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.02em;color:var(--text-mid)}
+.note{font-size:.9rem;color:var(--text-mid);border-top:3px double var(--line);padding-top:14px;margin-top:4px}
+
+/* commercial */
+.pharma .lead{color:oklch(0.9 0.025 332)}
+.deals{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.deal h3{display:flex;align-items:baseline;gap:14px;font-size:clamp(5.4rem,11vw,9.4rem);line-height:.9;color:var(--accent);letter-spacing:-.06em}
+.deal h3 span{font-size:clamp(1.4rem,2.4vw,2rem);letter-spacing:.02em;color:#fff}
+.rank{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:end;margin-bottom:22px}
+.who{font-size:1.15rem;font-weight:600;line-height:1.4;color:#fff!important;padding-bottom:2px}
+.terms div{display:grid;grid-template-columns:116px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line-d)}
+.terms dt{font-family:var(--mono);font-size:.74rem;color:var(--accent-lt);padding-top:3px}
+.terms dd{font-size:.96rem;color:oklch(0.93 0.015 332)}
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:36px;border-top:3px double oklch(0.98 0.015 332 / .45)}
+.ledger>div{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding-top:28px}
+.ledger .fig{font-weight:800;font-size:clamp(2.4rem,4vw,3.5rem);letter-spacing:-.04em;line-height:1;color:#fff;font-variation-settings:"opsz" 32}
+.ledger p+p{font-size:.92rem}
+
+/* data and science */
+.net-half{position:relative;margin:0;background:#fff;min-height:620px}
+.net-half img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:18px 18px 44px}
+.net-half figcaption{position:absolute;left:max(22px,100% - 570px);right:22px;bottom:14px;font-size:.78rem;color:var(--text-mid)}
+.bigline{border-top:3px double var(--line);border-bottom:3px double var(--line);padding:18px 0;margin:20px 0;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.bigline b{font-weight:800;font-size:clamp(2.8rem,5vw,4.2rem);letter-spacing:-.045em;line-height:1;color:var(--accent-ink);font-variation-settings:"opsz" 32}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:26px}
+.logos img{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 18px;height:84px;width:auto}
+.tm{font-size:.76rem;color:var(--text-mid);margin-top:10px!important}
+.cases{padding:40px 0 clamp(48px,5.4vw,72px)}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.case-grid article{border-top:3px double var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:12px}
+.tag{font-family:var(--mono);font-size:.76rem;color:var(--accent-ink)}
+.case-grid h3{font-size:clamp(1.4rem,2.2vw,1.8rem)}
+.meta{font-family:var(--mono);font-size:.76rem;color:var(--text-mid);margin-top:auto;border-top:1px solid var(--line);padding-top:10px}
+
+/* commercial model */
+.strategy>.wrap{padding:clamp(52px,6vw,80px) 0 clamp(44px,4.6vw,60px)}
+.stair{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end}
+.stair li{border-top:6px solid var(--accent);background-color:var(--tint);padding:18px 18px 22px;border-radius:0 0 8px 8px}
+.stair li.ahead{border-top:6px dashed var(--deep)}
+.stair .s1{min-height:132px} .stair .s2{min-height:170px} .stair .s3{min-height:208px} .stair .s4{min-height:246px}
+.stair h3{margin-bottom:8px;font-size:clamp(1.3rem,2.1vw,1.75rem)}
+.stair p{font-size:.93rem}
+.stair-key{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--mono);font-size:.76rem;color:var(--text-mid);margin:14px 0 36px;max-width:none}
+.stair-key i{display:inline-block;width:28px;vertical-align:middle;margin-right:8px;border-top:6px solid var(--accent)}
+.stair-key i.dash{border-top:6px dashed var(--deep)}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.values>div{border-top:3px double var(--ink);padding-top:16px}
+.values h3{margin-bottom:8px}
+.today{margin-top:28px;max-width:none;border-top:1px solid var(--line);padding-top:16px;color:var(--text-mid)}
+.plan{background-color:var(--tint)}
+.plain{list-style:none;counter-reset:p}
+.plain li{counter-increment:p;display:grid;grid-template-columns:36px 1fr;gap:10px;border-top:1px solid var(--line);padding:14px 0}
+.plain li::before{content:counter(p,lower-alpha) ")";font-family:var(--mono);color:var(--accent-ink)}
+.quote{margin:0;background-color:var(--deep);background-image:radial-gradient(ellipse 80% 70% at 90% 10%,oklch(0.40 0.13 345 / .8),transparent 70%);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,5.4vw,72px) max(22px,100% - 570px) clamp(48px,5.4vw,72px) 52px;color:#fff}
+.quote p{font-size:clamp(1.35rem,2.4vw,2rem);font-weight:600;letter-spacing:-.018em;line-height:1.32;color:#fff;font-variation-settings:"opsz" 32}
+.quote p.by{margin-top:22px;font-family:var(--mono);font-size:.78rem;color:var(--accent-lt);font-weight:500;letter-spacing:0;line-height:1.5}
+.quote .fn a{color:var(--accent-lt)}
+
+/* leadership */
+.people{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.person{border-top:3px double oklch(0.98 0.015 332 / .45);padding-top:20px}
+.face{display:block;width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;overflow:hidden;margin-bottom:16px;background:#c9ccd0}
+.face img{width:100%;height:100%;object-fit:cover;transform:scale(1.035);transition:transform .5s var(--ease)}
+.person:hover .face img{transform:scale(1.09)}
+.person h3{font-size:1.14rem;margin-bottom:4px}
+.person .role{font-family:var(--mono);font-size:.74rem;color:var(--accent-lt);line-height:1.5;margin-bottom:10px}
+.person p:last-child{font-size:.9rem}
+.board{margin-top:34px;max-width:none;border-top:1px solid var(--line-d);padding-top:16px;font-size:.93rem}
+.board b{color:#fff;margin-right:8px}
+.board span{white-space:normal}
+
+/* financials */
+.fin-grid2{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:40px;align-items:start}
+table.fin{min-width:560px}
+table.fin thead th:not(:first-child){text-align:right;font-family:var(--mono);font-size:.78rem}
+table.fin tbody th{font-weight:500;color:var(--text)}
+table.fin th,table.fin td{padding:16px 14px}
+table.fin tbody th{white-space:nowrap}
+table.fin td.num{white-space:nowrap}
+.under{margin-top:16px;font-size:.92rem;color:var(--text-mid)}
+.listing{border-top:3px double var(--ink)}
+.listing div{padding:14px 0;border-bottom:1px solid var(--line)}
+.listing dt{font-family:var(--mono);font-size:.74rem;color:var(--accent-ink);margin-bottom:3px}
+.listing dd{font-size:.94rem}
+
+/* news and contact */
+.newsl{list-style:none;margin:22px 0 18px}
+.newsl li{display:grid;grid-template-columns:112px 1fr;gap:14px;border-top:1px solid var(--line);align-items:center}
+.newsl time{font-family:var(--mono);font-size:.74rem;color:var(--text-mid)}
+.newsl a{display:flex;align-items:center;min-height:62px;padding:10px 0;font-weight:600;line-height:1.4;text-decoration:underline;text-decoration-color:var(--tint-2);text-underline-offset:4px;transition:color .2s var(--ease),text-decoration-color .2s var(--ease)}
+.newsl a:hover{color:var(--accent-ink);text-decoration-color:var(--accent)}
+.more{display:inline-flex;min-height:44px;align-items:center;font-weight:600;color:var(--accent-ink);text-decoration:underline;text-underline-offset:4px}
+.contact-half{background-color:var(--deep);background-image:linear-gradient(to bottom,transparent 55%,oklch(0.22 0.07 320));color:#fff;display:flex;flex-direction:column}
+.frog{margin:0;position:relative;flex:1;min-height:300px}
+.frog img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 34%}
+.contact-in{padding:28px max(22px,100% - 570px) 48px 52px}
+.contact-in h3{color:#fff;margin-bottom:10px;font-size:1.6rem}
+.contact-in p{color:oklch(0.9 0.02 332);margin-top:8px}
+.contact-col a{display:inline-flex;align-items:center;min-height:44px;margin-right:24px;text-decoration:underline;text-underline-offset:4px;color:var(--accent-lt)}
+.contact-half :focus-visible,.cover-art :focus-visible,.quote :focus-visible{outline-color:var(--accent-lt)}
+
+/* sources */
+.srcblock{padding-bottom:28px;border-bottom:1px solid var(--line-d)}
+.src-h{font-size:1.1rem;color:#fff;margin-bottom:14px}
+ol.sources{columns:2;column-gap:40px;padding-left:22px;font-size:.78rem;line-height:1.6}
+ol.sources li{break-inside:avoid;margin-bottom:6px;scroll-margin-top:96px}
+ol.sources li a{color:var(--accent-lt);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:2px 4px}
+ol.sources li:target{background:oklch(0.98 0.02 332 / .1);color:#fff}
+
+@media (min-width:1700px){
+  :root{--wrap:1400px}
+  .copy-l,.cover-copy{padding-left:max(22px,100% - 700px)}
+  .copy-r,.quote,.contact-in{padding-right:max(22px,100% - 700px)}
+  .net-half figcaption{left:max(22px,100% - 700px)}
+  body{font-size:17px}
+}
+@media (max-width:1040px){
+  .nav-links{gap:14px} .nav-links a:not(.btn){font-size:.8rem}
+}
+@media (max-width:900px){
+  .split,.cover,.head-row,.deals,.ledger,.case-grid,.fin-grid2,.values{grid-template-columns:minmax(0,1fr)}
+  .nav-links{gap:2px} .nav-links a:not(.btn){font-size:.92rem}
+  .head-row{gap:14px;margin-bottom:28px}
+  .cover{min-height:0}
+  .copy-l,.copy-r,.cover-copy,.quote,.contact-in{padding:44px 22px}
+  .cover-art{padding:22px 16px 14px}
+  .art-half{order:0;padding:36px 22px}
+  .net-half{min-height:0;aspect-ratio:1254/1180}
+  .net-half figcaption{left:22px}
+  .summary{grid-template-columns:minmax(0,1fr)}
+  .summary div{grid-template-columns:minmax(108px,auto) 1fr;padding:18px 0}
+  .summary div+div{border-top-width:1px;border-top-style:solid}
+  .deals,.case-grid{gap:36px}
+  .ledger{gap:8px}
+  .stair{grid-template-columns:minmax(0,1fr)}
+  .stair .s1,.stair .s2,.stair .s3,.stair .s4{min-height:0}
+  .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}
+  .frog{flex:none;aspect-ratio:4/3;min-height:0}
+  ol.sources{columns:1}
+}
+@media (max-width:560px){
+  .ledger>div{grid-template-columns:minmax(0,1fr);gap:8px}
+  .rank{gap:18px}
+  .rank h3{font-size:4.6rem}
+  .rank h3 span{font-size:1.2rem}
+  .rank{grid-template-columns:minmax(0,1fr);gap:12px}
+  table.fin{min-width:440px;font-size:.82rem}
+  table.fin th,table.fin td{padding:12px 8px}
+  table.fin tbody th{white-space:normal;min-width:112px}
+  .bigline{grid-template-columns:minmax(0,1fr);gap:8px}
+  .terms div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .people{grid-template-columns:minmax(0,1fr)}
+  .person{display:grid;grid-template-columns:96px 1fr;column-gap:16px}
+  .person .face{grid-row:span 3}
+  .newsl li{grid-template-columns:minmax(0,1fr);gap:0;padding-top:10px}
+  .folio{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){ .motif-flow{display:none} .person:hover .face img{transform:scale(1.035)} }
+@media print{ .cover-art,.quote,.contact-half{background-color:var(--deep)!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact} }
+.flinks{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:24px}
+.flinks a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-lt);font-weight:600;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+/* mc:surface */
+/* stock: ruled filing paper. 28px rhythm; dark printed ruling on white, BLIND WHITE on tint, negative on plum */
+.sec-white{background-color:var(--paper);background-image:linear-gradient(to bottom,var(--tint) 0,transparent 240px),linear-gradient(var(--sheet-edge),var(--sheet-edge)),linear-gradient(var(--sheet-edge),var(--sheet-edge));background-size:auto,1px 100%,1px 100%;background-position:0 0,11px 0,calc(100% - 11px) 0;background-repeat:no-repeat}
+.sec-tint{background-color:var(--tint);background-image:repeating-linear-gradient(to bottom,var(--blind) 0 1px,transparent 1px 28px),repeating-linear-gradient(to bottom,var(--blind-k) 0 2px,transparent 2px 140px)}
+.sec-dark{background-color:var(--deep);background-image:radial-gradient(ellipse 50% 40% at 88% 6%,oklch(0.38 0.13 345 / .55),transparent 72%),repeating-linear-gradient(to bottom,var(--sheet-neg) 0 1px,transparent 1px 28px)}
+.plan{background-color:var(--tint);background-image:repeating-linear-gradient(to bottom,var(--blind) 0 1px,transparent 1px 28px)}
+body>footer{background-color:var(--deep-2);background-image:repeating-linear-gradient(to bottom,var(--sheet-neg) 0 1px,transparent 1px 28px)}
+.table-scroll{background:var(--card)}
+@media print{ .sec-white,.sec-tint,.sec-dark,.plan,body>footer{background-image:none} }
+@media (forced-colors:active){ .sec-white,.sec-tint,.sec-dark{border-top:1px solid CanvasText} }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with BullFrog AI Holdings, Inc. Official investor relations: <a href="https://ir.bullfrogai.com/" target="_blank" rel="noopener">ir.bullfrogai.com</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.svg" alt="BullFrog AI" width="289" height="59"></span><span class="nav-tick">Nasdaq: BFRG</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#platform">Platform</a></li>
+        <li><a href="#pharma">Pharma work</a></li>
+        <li><a href="#science">Science</a></li>
+        <li><a href="#financials">Financials</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="https://ir.bullfrogai.com/financials/sec-filings?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=bullfrogai-ir-2026-12&amp;utm_content=nav" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://d1io3yog0oux5.cloudfront.net/_281c2c0fdc1ad69c7ed98dfbd80957f1/bullfrogai/db/2639/25127/pdf/BFRG_Corporate_Presentation_December_2026_%282026.12.28%29_FINAL.pdf?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=bullfrogai-ir-2026-12&amp;utm_content=nav" target="_blank" rel="noopener">Presentation <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="hero" class="hero sec-white">
+  <div class="cover">
+    <div class="cover-copy">
+      <p class="folio">Nasdaq: BFRG and BFRGW <span>Gaithersburg, Maryland</span></p>
+      <h1>Causal AI that looks for what may be driving disease</h1>
+      <p class="lead">BullFrog AI turns complex biological and clinical data into drug target candidates and patient subgroups. In 2026 it announced commercial agreements with a top&nbsp;5 and a top&nbsp;15 global pharmaceutical <span class="nw">company.<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-2">2</a><span class="sep">,</span><a href="#fn-3">3</a></sup></span></p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://d1io3yog0oux5.cloudfront.net/_281c2c0fdc1ad69c7ed98dfbd80957f1/bullfrogai/db/2639/25127/pdf/BFRG_Corporate_Presentation_December_2026_%282026.12.28%29_FINAL.pdf?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=hero">View Investor Presentation <span class="arw">&rarr;</span></a>
+        <a class="btn btn-ghost" href="https://ir.bullfrogai.com/financials/financial-results?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=hero">Explore Quarterly Results</a>
+      </div>
+    </div>
+    <figure class="cover-art">
+      <svg id="hero-motif" class="graph" viewBox="20 20 570 500" role="img" aria-label="Schematic network: many grey correlation links, with a directed orange path of potential causal links leading out from one ringed candidate driver"><g class="g-corr"><line x1="70" y1="70" x2="214" y2="54"/><line x1="70" y1="70" x2="52" y2="262"/><line x1="214" y1="54" x2="150" y2="168"/><line x1="214" y1="54" x2="318" y2="112"/><line x1="214" y1="54" x2="414" y2="44"/><line x1="318" y1="112" x2="414" y2="44"/><line x1="414" y1="44" x2="528" y2="66"/><line x1="528" y1="66" x2="468" y2="196"/><line x1="468" y1="196" x2="552" y2="270"/><line x1="552" y1="270" x2="478" y2="322"/><line x1="468" y1="196" x2="478" y2="322"/><line x1="318" y1="112" x2="352" y2="250"/><line x1="468" y1="196" x2="352" y2="250"/><line x1="352" y1="250" x2="478" y2="322"/><line x1="352" y1="250" x2="348" y2="404"/><line x1="352" y1="250" x2="196" y2="338"/><line x1="352" y1="250" x2="150" y2="168"/><line x1="52" y1="262" x2="150" y2="168"/><line x1="52" y1="262" x2="196" y2="338"/><line x1="52" y1="262" x2="78" y2="452"/><line x1="78" y1="452" x2="196" y2="338"/><line x1="78" y1="452" x2="262" y2="500"/><line x1="262" y1="500" x2="348" y2="404"/><line x1="262" y1="500" x2="196" y2="338"/><line x1="348" y1="404" x2="500" y2="474"/><line x1="500" y1="474" x2="552" y2="270"/><line x1="478" y1="322" x2="348" y2="404"/><line x1="150" y1="168" x2="468" y2="196"/><line x1="318" y1="112" x2="196" y2="338"/><line x1="150" y1="168" x2="352" y2="250"/><line x1="414" y1="44" x2="468" y2="196"/><line x1="262" y1="500" x2="500" y2="474"/><line x1="78" y1="452" x2="348" y2="404"/><line x1="70" y1="70" x2="150" y2="168"/><line x1="528" y1="66" x2="318" y2="112"/><line x1="318" y1="112" x2="478" y2="322"/><line x1="196" y1="338" x2="52" y2="262"/></g><line class="g-cause" x1="178.5" y1="158.5" x2="301.9" y2="117.4"/><path class="g-head" d="M301.9 117.4L289.3 130.0L284.2 114.9Z"/><line class="g-flow motif-flow" pathLength="100" x1="178.5" y1="158.5" x2="301.9" y2="117.4" style="animation-delay:0s"/><line class="g-cause" x1="330.2" y1="118.8" x2="453.2" y2="187.7"/><path class="g-head" d="M453.2 187.7L435.3 186.9L443.1 172.9Z"/><line class="g-flow motif-flow" pathLength="100" x1="330.2" y1="118.8" x2="453.2" y2="187.7" style="animation-delay:0.55s"/><line class="g-cause" x1="157.8" y1="197.0" x2="191.6" y2="321.6"/><path class="g-head" d="M191.6 321.6L179.7 308.2L195.1 304.1Z"/><line class="g-flow motif-flow" pathLength="100" x1="157.8" y1="197.0" x2="191.6" y2="321.6" style="animation-delay:0.3s"/><line class="g-cause" x1="208.8" y1="343.6" x2="332.4" y2="397.2"/><path class="g-head" d="M332.4 397.2L314.5 398.2L320.9 383.5Z"/><line class="g-flow motif-flow" pathLength="100" x1="208.8" y1="343.6" x2="332.4" y2="397.2" style="animation-delay:0.85s"/><line class="g-cause" x1="359.8" y1="396.5" x2="463.6" y2="331.1"/><path class="g-head" d="M463.6 331.1L454.3 346.4L445.8 332.9Z"/><line class="g-flow motif-flow" pathLength="100" x1="359.8" y1="396.5" x2="463.6" y2="331.1" style="animation-delay:1.4s"/><line class="g-cause" x1="480.0" y1="335.9" x2="497.6" y2="457.2"/><path class="g-head" d="M497.6 457.2L487.4 442.5L503.2 440.2Z"/><line class="g-flow motif-flow" pathLength="100" x1="480.0" y1="335.9" x2="497.6" y2="457.2" style="animation-delay:1.95s"/><circle class="g-node" cx="318" cy="112" r="11"/><circle class="g-node" cx="468" cy="196" r="11"/><circle class="g-node" cx="196" cy="338" r="11"/><circle class="g-node" cx="348" cy="404" r="11"/><circle class="g-node" cx="478" cy="322" r="11"/><circle class="g-node" cx="500" cy="474" r="11"/><circle class="g-other" cx="70" cy="70" r="5"/><circle class="g-other" cx="528" cy="66" r="5"/><circle class="g-other" cx="78" cy="452" r="5"/><circle class="g-other" cx="262" cy="500" r="7"/><circle class="g-other" cx="414" cy="44" r="5"/><circle class="g-other" cx="552" cy="270" r="5"/><circle class="g-other" cx="52" cy="262" r="7"/><circle class="g-other" cx="352" cy="250" r="7"/><circle class="g-other" cx="214" cy="54" r="5"/><circle class="g-ring motif-ring" cx="150" cy="168" r="27"/><circle class="g-drv" cx="150" cy="168" r="16"/></svg>
+      <figcaption><span><i class="k k-corr"></i>Correlation</span><span><i class="k k-cause"></i>Potential causal link</span><button type="button" class="pause" data-motif-toggle aria-label="Pause or play the network animation">Pause</button></figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <dl class="summary">
+      <div><dt>2</dt><dd>major pharmaceutical agreements secured in 2026<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+      <div><dt>10</dt><dd>novel drug target candidates identified, prioritized and delivered in major depressive disorder<sup class="fn"><a href="#fn-4">4</a></sup></dd></div>
+      <div><dt>2,800+</dt><dd>human brain samples across datasets the company accesses<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+    </dl>
+  </div>
+</section>
+<section id="platform" class="split sec-tint">
+  <figure class="half art-half">
+    <div class="art-in reveal"><svg class="stages" viewBox="0 0 520 640" role="img" aria-label="Illustrative schematic of the three technologies: scattered data points arranged into a grid, a directed graph of potential drivers, and a ranked list of candidates"><line class="s-rule" x1="0" y1="2" x2="520" y2="2"/><text class="s-lab" x="0" y="34">bfPREP</text><rect class="s-raw" x="96" y="179" width="11" height="11" transform="rotate(19 101 184)"/><circle class="s-raw" cx="115" cy="141" r="4"/><circle class="s-raw" cx="32" cy="163" r="8"/><rect class="s-raw" x="38" y="104" width="11" height="11" transform="rotate(74 43 109)"/><circle class="s-raw" cx="28" cy="174" r="8"/><circle class="s-raw" cx="68" cy="62" r="4"/><rect class="s-raw" x="125" y="111" width="11" height="11" transform="rotate(8 130 116)"/><circle class="s-raw" cx="75" cy="69" r="8"/><circle class="s-raw" cx="122" cy="65" r="8"/><rect class="s-raw" x="45" y="179" width="11" height="11" transform="rotate(28 50 184)"/><circle class="s-raw" cx="175" cy="138" r="8"/><circle class="s-raw" cx="29" cy="131" r="8"/><rect class="s-raw" x="115" y="64" width="11" height="11" transform="rotate(28 120 69)"/><circle class="s-raw" cx="25" cy="129" r="4"/><circle class="s-raw" cx="88" cy="111" r="4"/><rect class="s-raw" x="152" y="73" width="11" height="11" transform="rotate(73 157 78)"/><circle class="s-raw" cx="92" cy="129" r="8"/><circle class="s-raw" cx="60" cy="71" r="8"/><rect class="s-raw" x="160" y="139" width="11" height="11" transform="rotate(24 165 144)"/><circle class="s-raw" cx="109" cy="70" r="8"/><path class="s-arrow" d="M230 120H286M274 110L288 120L274 130"/><circle class="s-clean" cx="326" cy="66" r="7"/><circle class="s-clean" cx="369" cy="66" r="7"/><circle class="s-clean" cx="412" cy="66" r="7"/><circle class="s-clean" cx="455" cy="66" r="7"/><circle class="s-clean" cx="498" cy="66" r="7"/><circle class="s-clean" cx="326" cy="102" r="7"/><circle class="s-clean" cx="369" cy="102" r="7"/><circle class="s-clean" cx="412" cy="102" r="7"/><circle class="s-clean" cx="455" cy="102" r="7"/><circle class="s-clean" cx="498" cy="102" r="7"/><circle class="s-clean" cx="326" cy="138" r="7"/><circle class="s-clean" cx="369" cy="138" r="7"/><circle class="s-clean" cx="412" cy="138" r="7"/><circle class="s-clean" cx="455" cy="138" r="7"/><circle class="s-clean" cx="498" cy="138" r="7"/><circle class="s-clean" cx="326" cy="174" r="7"/><circle class="s-clean" cx="369" cy="174" r="7"/><circle class="s-clean" cx="412" cy="174" r="7"/><circle class="s-clean" cx="455" cy="174" r="7"/><circle class="s-clean" cx="498" cy="174" r="7"/><line class="s-rule" x1="0" y1="212" x2="520" y2="212"/><text class="s-lab" x="0" y="244">bfLEAP</text><line class="s-link" x1="186" y1="280" x2="300" y2="250"/><line class="s-link" x1="300" y1="250" x2="330" y2="318"/><line class="s-link" x1="200" y1="378" x2="330" y2="400"/><line class="s-link" x1="330" y1="400" x2="466" y2="378"/><line class="s-link" x1="186" y1="280" x2="330" y2="318"/><line class="s-link" x1="200" y1="378" x2="450" y2="268"/><line class="s-link" x1="330" y1="400" x2="450" y2="268"/><line class="s-link" x1="300" y1="250" x2="186" y2="280"/><line class="s-cause" x1="73.0" y1="324.8" x2="160.9" y2="290.0"/><path class="s-head" d="M173.0 285.2L163.5 296.5L158.3 283.5Z"/><line class="s-cause" x1="73.2" y1="334.5" x2="174.5" y2="369.2"/><path class="s-head" d="M186.8 373.5L172.2 375.9L176.7 362.6Z"/><line class="s-cause" x1="199.5" y1="283.6" x2="303.9" y2="311.1"/><path class="s-head" d="M316.5 314.4L302.1 317.9L305.7 304.3Z"/><line class="s-cause" x1="342.9" y1="312.6" x2="425.1" y2="278.4"/><path class="s-head" d="M437.1 273.4L427.8 284.8L422.4 271.9Z"/><line class="s-cause" x1="342.8" y1="323.7" x2="441.3" y2="367.1"/><path class="s-head" d="M453.2 372.3L438.5 373.5L444.1 360.7Z"/><circle class="s-drv" cx="60" cy="330" r="14"/><circle class="s-node" cx="186" cy="280" r="10"/><circle class="s-node" cx="200" cy="378" r="10"/><circle class="s-node" cx="330" cy="318" r="10"/><circle class="s-node" cx="450" cy="268" r="10"/><circle class="s-node" cx="466" cy="378" r="10"/><circle class="s-node" cx="330" cy="400" r="10"/><circle class="s-node" cx="300" cy="250" r="10"/><line class="s-rule" x1="0" y1="428" x2="520" y2="428"/><text class="s-lab" x="0" y="460">bfARENAS</text><rect class="s-top" x="0" y="482" width="520" height="34" rx="6"/><text class="s-num-top" x="22" y="507">1</text><rect class="s-bar on" x="56" y="495" width="170" height="8" rx="4"/><rect class="s-bar on" x="250" y="495" width="110" height="8" rx="4"/><circle class="s-dot-on" cx="436" cy="499" r="6"/><circle class="s-dot-on" cx="462" cy="499" r="6"/><circle class="s-dot-on" cx="488" cy="499" r="6"/><rect class="s-row" x="0" y="524" width="520" height="34" rx="6"/><text class="s-num" x="22" y="549">2</text><rect class="s-bar" x="56" y="537" width="170" height="8" rx="4"/><rect class="s-bar" x="250" y="537" width="110" height="8" rx="4"/><circle class="s-dot-on" cx="436" cy="541" r="6"/><circle class="s-dot-on" cx="462" cy="541" r="6"/><circle class="s-dot" cx="488" cy="541" r="6"/><rect class="s-row" x="0" y="566" width="520" height="34" rx="6"/><text class="s-num" x="22" y="591">3</text><rect class="s-bar" x="56" y="579" width="170" height="8" rx="4"/><rect class="s-bar" x="250" y="579" width="110" height="8" rx="4"/><circle class="s-dot-on" cx="436" cy="583" r="6"/><circle class="s-dot" cx="462" cy="583" r="6"/><circle class="s-dot" cx="488" cy="583" r="6"/><rect class="s-row" x="0" y="608" width="520" height="34" rx="6"/><text class="s-num" x="22" y="633">4</text><rect class="s-bar" x="56" y="621" width="170" height="8" rx="4"/><rect class="s-bar" x="250" y="621" width="110" height="8" rx="4"/><circle class="s-dot" cx="436" cy="625" r="6"/><circle class="s-dot" cx="462" cy="625" r="6"/><circle class="s-dot" cx="488" cy="625" r="6"/></svg><figcaption>Illustrative schematic: data harmonized, potential drivers mapped, candidates ranked.</figcaption></div>
+  </figure>
+  <div class="half copy-r">
+    <p class="folio">&sect; 1 <span>The platform</span></p>
+    <h2>Three technologies, one flexible platform</h2>
+    <p class="lead">Drug development is costly, slow and marked by high rates of failure, and more data does not by itself mean better decisions.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+    <p>BullFrog AI applies causal analysis to that data. Correlation shows what is linked to disease. Causal AI asks what may be driving it, to inform which targets, programs and trial strategies to pursue.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+    <ol class="clauses">
+      <li class="reveal"><h3>bfPREP <span>Data harmonization</span></h3><p>Turns complex biological and clinical data into standardized, AI-ready datasets. For Eleison Pharmaceuticals it converted more than 10,000 pages of clinical trial PDFs into one.<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-5">5</a></sup></p></li>
+      <li class="reveal" style="--d:.08s"><h3>bfLEAP <span>Causal AI analytics</span></h3><p>Applies causal and graph analytics to identify potential disease drivers and patient subgroups. Used in major depressive disorder and pancreatic cancer.<sup class="fn"><a href="#fn-1">1</a></sup></p></li>
+      <li class="reveal" style="--d:.16s"><h3>bfARENAS <span>Decision support</span></h3><p>Compares targets, programs and trial designs head to head across explicit scenarios, without forcing them into a single score. Introduced in March 2026.<sup class="fn"><a href="#fn-6">6</a></sup></p></li>
+    </ol>
+    <p class="note">Each technology can be deployed alone or with the others. Every output is traceable, every analytical decision is logged, and each recommendation is designed to be reviewed and validated by the scientific team before it drives a decision.<sup class="fn"><a href="#fn-4">4</a></sup></p>
+  </div>
+</section>
+<section id="pharma" class="pharma sec-dark">
+  <div class="wrap">
+    <div class="head-row">
+      <div><p class="folio">&sect; 2 <span>Commercial engagements</span></p>
+      <h2>Two global pharmaceutical companies, two disease areas</h2></div>
+      <p class="lead">The first engagement, in neuropsychiatry, has had all of its contracted deliverables completed. The second, announced in December, takes all three technologies into inflammatory disease.<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-3">3</a></sup></p>
+    </div>
+    <div class="deals">
+      <article class="deal reveal">
+        <div class="rank"><h3><span>Top</span> 5</h3>
+        <p class="who">Global pharmaceutical company by 2025 revenue, and the first major pharma customer<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-2">2</a></sup></p></div>
+        <dl class="terms">
+          <div><dt>Announced</dt><dd>March 30, 2026</dd></div>
+          <div><dt>Disease area</dt><dd>Major depressive disorder</dd></div>
+          <div><dt>Delivered</dt><dd>All 3 contracted deliverables, with 10 novel drug target candidates identified and prioritized<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-4">4</a></sup></dd></div>
+          <div><dt>Option</dt><dd>The customer may take exclusive R&amp;D rights to one selected target for three years<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-2">2</a></sup></dd></div>
+          <div><dt>Status</dt><dd>Feasibility study completed; customer evaluation underway<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+        </dl>
+      </article>
+      <article class="deal reveal" style="--d:.1s">
+        <div class="rank"><h3><span>Top</span> 15</h3>
+        <p class="who">Global pharmaceutical company, and the second major pharma customer<sup class="fn"><a href="#fn-3">3</a></sup></p></div>
+        <dl class="terms">
+          <div><dt>Announced</dt><dd>December 2, 2026</dd></div>
+          <div><dt>Disease area</dt><dd>Inflammatory disease</dd></div>
+          <div><dt>Work</dt><dd>Commercial R&amp;D pilot using bfPREP, bfLEAP and bfARENAS to identify and prioritize novel transcriptional programs and rank causal drivers across tissue types<sup class="fn"><a href="#fn-3">3</a></sup></dd></div>
+          <div><dt>Timing</dt><dd>Completion anticipated in the first quarter of 2027<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+          <div><dt>Next step</dt><dd>Joint evaluation of whether to expand into broader drug discovery and development work<sup class="fn"><a href="#fn-3">3</a></sup></dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="ledger">
+      <div class="reveal"><p class="fig">$278,963</p><p>Collaboration revenue in the nine months to September 30, 2026, from the first two deliverables of the major depressive disorder agreement. The same period of 2025 recorded $116,670, from the Eleison collaboration.<sup class="fn"><a href="#fn-7">7</a></sup></p></div>
+      <div class="reveal" style="--d:.1s"><p class="fig">~50</p><p>Commercial opportunities across prospective and existing customers as of December 1, 2026, with multiple in statement-of-work development or negotiation. Opportunities may not result in agreements.<sup class="fn"><a href="#fn-1">1</a></sup></p></div>
+    </div>
+  </div>
+</section>
+<section id="science" class="science">
+  <div class="split sec-white">
+    <figure class="half net-half"><img src="img/network.jpg" alt="Network graphic of dense purple node clusters joined by fine links" width="1254" height="1103" loading="lazy"><figcaption>Network graphic published on the company's investor relations site</figcaption></figure>
+    <div class="half copy-r">
+      <p class="folio">&sect; 3 <span>Data and science</span></p>
+      <h2>Johns Hopkins technology, brain-tissue data</h2>
+      <p>bfLEAP rests on technology originally developed at the Johns Hopkins University Applied Physics Laboratory. BullFrog AI holds an exclusive worldwide license, and its annual report lists three granted U.S. patents under it, expiring in 2037 and 2038.<sup class="fn"><a href="#fn-8">8</a></sup></p>
+      <p class="bigline"><b>2,800+</b> <span>human brain samples across datasets the company accesses, covering major depressive disorder, schizophrenia and bipolar disorder.<sup class="fn"><a href="#fn-1">1</a></sup></span></p>
+      <p>Since September 2023 the company has partnered with the Lieber Institute for Brain Development, mining its transcriptomic, genomic, DNA methylation, cell-line, clinical and imaging data.<sup class="fn"><a href="#fn-8">8</a></sup> BullFrog AI also offers its technology through Scientist.com, a marketplace for scientific research services.<sup class="fn"><a href="#fn-9">9</a></sup></p>
+      <div class="logos">
+        <img src="img/jhu-apl-logo.png" alt="Johns Hopkins Applied Physics Laboratory" width="256" height="125" loading="lazy">
+        <img src="img/libd-logo.png" alt="Lieber Institute for Brain Development" width="469" height="245" loading="lazy">
+      </div>
+      <p class="tm">Research partners as shown on bullfrogai.com. Trademarks of their owners.</p>
+    </div>
+  </div>
+  <div class="cases sec-tint">
+    <div class="wrap case-grid">
+      <article class="reveal">
+        <p class="tag">Pancreatic cancer</p>
+        <h3>A patient subgroup found in Phase 3 trial data</h3>
+        <p>With Eleison Pharmaceuticals and Moffitt Cancer Center, the company re-analyzed a randomized Phase 3 trial of glufosfamide, an investigational drug. The exploratory post-hoc analysis suggested different survival outcomes within an identified patient subgroup, which could inform future trial design and patient selection.<sup class="fn"><a href="#fn-1">1</a><span class="sep">,</span><a href="#fn-10">10</a></sup></p>
+        <p class="meta">Presented at the ASCO Gastrointestinal Cancers Symposium, January 2026</p>
+      </article>
+      <article class="reveal" style="--d:.1s">
+        <p class="tag">Schizophrenia</p>
+        <h3>New genetic relationships in the CATIE trials</h3>
+        <p>With the Lieber Institute, the company analyzed data from about 200 patients in the CATIE antipsychotic trials, with almost 1 million genetic data points for each. bfLEAP revealed previously unknown relationships between individual genetic variants and negative symptoms.<sup class="fn"><a href="#fn-8">8</a></sup></p>
+        <p class="meta">Case study in the Form 10-K for 2025</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="strategy" class="strategy sec-white">
+  <div class="wrap">
+    <div class="head-row">
+      <div><p class="folio">&sect; 4 <span>Commercial model</span></p>
+      <h2>Land, demonstrate, extend, expand</h2></div>
+      <p class="lead">Engagements are designed to start with a feasibility study: a defined question, a defined deliverable and a defined timeline.<sup class="fn"><a href="#fn-9">9</a></sup></p>
+    </div>
+    <ol class="stair">
+      <li class="reveal s1"><h3>Land</h3><p>Secure initial commercial R&amp;D engagements.</p></li>
+      <li class="reveal s2" style="--d:.07s"><h3>Demonstrate</h3><p>Deliver insights aligned with the customer's research objectives.</p></li>
+      <li class="reveal s3 ahead" style="--d:.14s"><h3>Extend</h3><p>Pursue follow-on agreements and strategic partnerships with existing customers.</p></li>
+      <li class="reveal s4 ahead" style="--d:.21s"><h3>Expand</h3><p>Broaden relationships across research programs, therapeutic areas and technologies.</p></li>
+    </ol>
+    <p class="stair-key"><span><i class="solid"></i>Demonstrated capabilities</span><span><i class="dash"></i>Potential expansion</span><sup class="fn"><a href="#fn-1">1</a></sup></p>
+    <div class="values">
+      <div class="reveal"><h3>Drug discovery assets</h3><p>Generate novel drug targets for potential licensing and strategic partnerships.</p></div>
+      <div class="reveal" style="--d:.07s"><h3>Enterprise business</h3><p>Advance the BullFrog Operating System toward an integrated solution for pharmaceutical R&amp;D, with potential recurring revenue.</p></div>
+      <div class="reveal" style="--d:.14s"><h3>Data Networks</h3><p>Expand data coverage across therapeutic areas through partnerships and proprietary data generation.</p></div>
+    </div>
+    <p class="today">Revenue today comes from project-based commercial engagements. The company names expanded engagements, licensing and partnership fees and potential recurring enterprise revenue as future opportunities.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+  </div>
+  <div class="split plan">
+    <div class="half copy-l">
+      <p class="folio">2027 commercial priorities</p>
+      <ol class="plain">
+        <li><span>Pursue additional drug targets and expanded research programs with the top 5 company.</span></li>
+        <li><span>Complete the top 15 pilot and evaluate broader research opportunities.</span></li>
+        <li><span>Convert pipeline opportunities into new pharmaceutical and biotechnology engagements.</span></li>
+        <li><span>Use Scientist.com to widen market visibility and support customer acquisition.<sup class="fn"><a href="#fn-1">1</a></sup></span></li>
+      </ol>
+    </div>
+    <blockquote class="half quote">
+      <p>&ldquo;As we enter 2027, our priorities are to expand existing customer relationships, secure new commercial agreements and advance opportunities for broader technology adoption.&rdquo;<sup class="fn"><a href="#fn-4">4</a></sup></p>
+      <p class="by">Vin Singh, Founder and Chief Executive Officer</p>
+    </blockquote>
+  </div>
+</section>
+<section id="team" class="team sec-dark">
+  <div class="wrap">
+    <div class="head-row">
+      <div><p class="folio">&sect; 5 <span>Leadership</span></p>
+      <h2>Founder-led, with commercial leadership added in 2026</h2></div>
+      <p class="lead">In June the company named leads for commercial sales, business development and scientific operations to build its sales pipeline.<sup class="fn"><a href="#fn-11">11</a></sup></p>
+    </div>
+    <ul class="people"><li class="person"><span class="face"><img src="img/head-singh.jpg" alt="Vin Singh" width="310" height="310" loading="lazy"></span><h3>Vin Singh</h3><p class="role">Founder, Chairman and CEO</p><p>Founded BullFrog AI in 2017.<sup class="fn"><a href="#fn-12">12</a></sup> Earlier founded MaxCyte and Next Healthcare, and was a cell therapy executive at Thermo Fisher Scientific.</p></li><li class="person"><span class="face"><img src="img/head-blacher.jpg" alt="Josh Blacher" width="310" height="310" loading="lazy"></span><h3>Josh Blacher</h3><p class="role">Chief Financial Officer</p><p>Public and private company CFO with capital markets experience, including roles at Teva, Deutsche Asset Management and Morgan Stanley.</p></li><li class="person"><span class="face"><img src="img/head-roos.jpg" alt="Eric Roos" width="310" height="310" loading="lazy"></span><h3>Eric Roos</h3><p class="role">SVP, Business Development and Corporate Strategy</p><p>Former Chief Business Development Officer at Aspect Biosystems and strategic alliances leader at Thermo Fisher Scientific.</p></li><li class="person"><span class="face"><img src="img/head-stewart.jpg" alt="John Stewart" width="310" height="310" loading="lazy"></span><h3>John Stewart</h3><p class="role">SVP, Commercial Sales</p><p>25+ years of enterprise sales and go-to-market experience, with executive roles at Netrix Global and Ricoh USA.</p></li><li class="person"><span class="face"><img src="img/head-hazel.jpg" alt="Thomas Hazel, Ph.D." width="310" height="310" loading="lazy"></span><h3>Thomas Hazel, Ph.D.</h3><p class="role">VP, Scientific Operations</p><p>20+ years of R&amp;D leadership in drug discovery and clinical development. Ph.D. in genetics from the University of Illinois.</p></li></ul>
+    <p class="board"><b>Independent directors</b> William Enright, chair of the Compensation Committee; Jason D. Hanson, chair of the Nominating and Corporate Governance Committee; R. Donald Elsey, chair of the Audit Committee.<sup class="fn"><a href="#fn-12">12</a></sup> <span>Biographies from the corporate presentation.<sup class="fn"><a href="#fn-1">1</a></sup></span></p>
+  </div>
+</section>
+<section id="financials" class="financials sec-white">
+  <div class="wrap">
+    <div class="head-row">
+      <div><p class="folio">&sect; 6 <span>Financial results and listing</span></p>
+      <h2>Quarter ended September 30, 2026</h2></div>
+      <p class="lead">Nine-month collaboration revenue was $278,963, against $116,670 a year earlier. Cash and cash equivalents were $4,989,914 at quarter end.<sup class="fn"><a href="#fn-7">7</a></sup></p>
+    </div>
+    <div class="fin-grid2">
+      <div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Condensed results table">
+          <table class="fin">
+            <caption>US dollars, as filed, unaudited</caption>
+            <thead><tr><th scope="col">Statement of operations</th><th scope="col">9M 2026</th><th scope="col">9M 2025</th><th scope="col">Q3 2026</th><th scope="col">Q3 2025</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Collaboration revenue</th><td class="num">278,963</td><td class="num">116,670</td><td class="num">63,578</td><td class="num">83,413</td></tr>
+              <tr><th scope="row">Cost of revenue</th><td class="num">162,028</td><td class="num">94,778</td><td class="num">53,542</td><td class="num">68,043</td></tr>
+              <tr><th scope="row">Research and development</th><td class="num">1,213,515</td><td class="num">1,402,549</td><td class="num">439,240</td><td class="num">345,992</td></tr>
+              <tr><th scope="row">General and administrative</th><td class="num">3,988,877</td><td class="num">3,715,319</td><td class="num">1,622,565</td><td class="num">1,239,061</td></tr>
+              <tr><th scope="row">Net loss</th><td class="num">(4,976,572)</td><td class="num">(5,017,894)</td><td class="num">(2,011,881)</td><td class="num">(1,551,612)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="under">Full year 2025: revenue $116,670, net loss $6,498,068.<sup class="fn"><a href="#fn-8">8</a></sup> Net proceeds from common stock sales were $7,851,626 in the nine months to September 30, 2026. Cash and cash equivalents were $2,183,705 at December 31, 2025.<sup class="fn"><a href="#fn-7">7</a></sup></p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://ir.bullfrogai.com/financials/financial-results?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=financials">Explore Quarterly Results <span class="arw">&rarr;</span></a>
+          <a class="btn btn-ghost" href="https://ir.bullfrogai.com/financials/sec-filings?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=financials">SEC filings</a>
+        </div>
+      </div>
+      <dl class="listing">
+        <div><dt>Listing</dt><dd>Nasdaq Capital Market: BFRG (common stock) and BFRGW (tradeable warrants). Public since February 2023.<sup class="fn"><a href="#fn-13">13</a><span class="sep">,</span><a href="#fn-16">16</a></sup></dd></div>
+        <div><dt>Share consolidation</dt><dd>1-for-10 reverse stock split effective November 30, 2026.<sup class="fn"><a href="#fn-13">13</a></sup></dd></div>
+        <div><dt>Bid price</dt><dd>Nasdaq confirmed on December 14, 2026 that the company had regained compliance with its $1.00 minimum bid price requirement.<sup class="fn"><a href="#fn-14">14</a></sup></dd></div>
+        <div><dt>Analyst coverage</dt><dd>James Kisner, Water Tower Research. An analyst's opinions and forecasts are the analyst's own and are not those of the company.<sup class="fn"><a href="#fn-15">15</a></sup></dd></div>
+        <div><dt>Transfer agent</dt><dd>VStock Transfer, LLC, Woodmere, New York.<sup class="fn"><a href="#fn-16">16</a></sup></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+<section id="news" class="split news sec-tint">
+  <div class="half copy-l">
+    <p class="folio">&sect; 7 <span>News and investor contact</span></p>
+    <h2>Recent announcements</h2>
+    <ul class="newsl"><li class="reveal"><time datetime="2026-12-29">Dec 29, 2026</time><a href="https://ir.bullfrogai.com/news-events/press-releases/detail/96/bullfrog-ai-releases-updated-corporate-presentation-highlighting-commercial-progress-and-2027-growth-strategy">Updated corporate presentation sets out 2027 growth strategy</a></li><li class="reveal"><time datetime="2026-12-15">Dec 15, 2026</time><a href="https://ir.bullfrogai.com/news-events/press-releases/detail/95/bullfrog-ai-regains-compliance-with-nasdaq-minimum-bid-price-requirement">Compliance with Nasdaq minimum bid price requirement regained</a></li><li class="reveal"><time datetime="2026-12-02">Dec 2, 2026</time><a href="https://ir.bullfrogai.com/news-events/press-releases/detail/94/bullfrog-ai-announces-commercial-agreement-with-top-15-global-pharmaceutical-company-to-advance-inflammatory-disease-research">Commercial agreement with a top 15 global pharmaceutical company</a></li><li class="reveal"><time datetime="2026-10-06">Oct 6, 2026</time><a href="https://ir.bullfrogai.com/news-events/press-releases/detail/90/bullfrog-ai-announces-positive-progress-in-drug-discovery-program-for-top-5-global-pharmaceutical-in-major-depressive-disorder">Targets identified and prioritized in the major depressive disorder program</a></li><li class="reveal"><time datetime="2026-06-02">Jun 2, 2026</time><a href="https://ir.bullfrogai.com/news-events/press-releases/detail/86/bullfrog-ai-announces-new-commercial-leadership-team-to-execute-growth-strategy-for-its-integrated-pharma-ai-platform">New commercial leadership team appointed</a></li><li class="reveal"><time datetime="2026-03-30">Mar 30, 2026</time><a href="https://ir.bullfrogai.com/news-events/press-releases/detail/82/bullfrog-ai-announces-commercial-agreement-with-top-5-global-pharmaceutical-company-to-identify-and-prioritize-therapeutic-target-in-major-depressive-disorder">Commercial agreement with a top 5 global pharmaceutical company</a></li></ul>
+    <p><a class="more" href="https://ir.bullfrogai.com/news-events/press-releases?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=news">All press releases</a></p>
+  </div>
+  <div class="half contact-half">
+    <figure class="frog"><img src="img/frog-art.jpg" alt="Company artwork of a faceted blue frog leaping through a ring into a network" width="1006" height="1006" loading="lazy"></figure>
+    <div class="contact-in">
+      <h3>Investor relations</h3>
+      <p>Erika Schultz, Director and Head of Investor Relations and Corporate Communications</p>
+      <p class="contact-col"><a href="mailto:ir@bullfrogai.com">ir@bullfrogai.com</a><a href="tel:+12406586710">240-658-6710</a></p>
+      <p>BullFrog AI Holdings, Inc., 325 Ellington Blvd. #317, Gaithersburg, MD 20878</p>
+      <div class="cta">
+        <a class="btn btn-primary-light" href="https://d1io3yog0oux5.cloudfront.net/_281c2c0fdc1ad69c7ed98dfbd80957f1/bullfrogai/db/2639/25127/pdf/BFRG_Corporate_Presentation_December_2026_%282026.12.28%29_FINAL.pdf?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=contact">View Investor Presentation <span class="arw">&rarr;</span></a>
+        <a class="btn btn-ghost-light" href="https://ir.bullfrogai.com/news-events/email-alerts?utm_source=mediaconsole&utm_medium=landing-page&utm_campaign=bullfrogai-ir-2026-12&utm_content=contact">Sign up for investor alerts</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<nav class="flinks footer-links" aria-label="Investor links">
+  <a href="https://ir.bullfrogai.com/financials/sec-filings?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=bullfrogai-ir-2026-12&amp;utm_content=footer">SEC filings</a>
+  <a href="https://ir.bullfrogai.com/news-events/presentations?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=bullfrogai-ir-2026-12&amp;utm_content=footer">Presentations</a>
+  <a href="https://ir.bullfrogai.com/news-events/press-releases?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=bullfrogai-ir-2026-12&amp;utm_content=footer">Press releases</a>
+  <a href="https://ir.bullfrogai.com/news-events/email-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=bullfrogai-ir-2026-12&amp;utm_content=footer">Investor alerts</a>
+</nav>
+<div class="srcblock">
+  <h2 class="src-h">Sources</h2>
+  <ol class="sources">
+    <li id="fn-1">Corporate presentation, December 29, 2026 (Exhibit 99.1 to Form 8-K filed December 30, 2026). <a href="https://www.sec.gov/Archives/edgar/data/1829247/000162828026081495/bfrgcorporatepresentatio.htm">SEC.gov</a></li>
+    <li id="fn-2">Press release, March 30, 2026: commercial agreement with a top 5 global pharmaceutical company. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/82/bullfrog-ai-announces-commercial-agreement-with-top-5-global-pharmaceutical-company-to-identify-and-prioritize-therapeutic-target-in-major-depressive-disorder">Release</a></li>
+    <li id="fn-3">Press release, December 2, 2026: commercial agreement with a top 15 global pharmaceutical company. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/94/bullfrog-ai-announces-commercial-agreement-with-top-15-global-pharmaceutical-company-to-advance-inflammatory-disease-research">Release</a></li>
+    <li id="fn-4">Press release, December 29, 2026: updated corporate presentation. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/96/bullfrog-ai-releases-updated-corporate-presentation-highlighting-commercial-progress-and-2027-growth-strategy">Release</a></li>
+    <li id="fn-5">Press release, September 8, 2025: Eleison Pharmaceuticals collaboration. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/68/bullfrog-ais-bfprep-and-bfleap-platforms-deliver-real-world-impact-in-eleison-pharmaceuticals-collaboration">Release</a></li>
+    <li id="fn-6">Press release, March 25, 2026: bfARENAS decision engine. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/81/bullfrog-ai-unveils-bfarenas-scenario-based-decision-engine">Release</a></li>
+    <li id="fn-7">Form 10-Q for the quarter ended September 30, 2026, filed November 13, 2026. <a href="https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm">SEC.gov</a></li>
+    <li id="fn-8">Form 10-K for the year ended December 31, 2025, filed March 19, 2026. <a href="https://www.sec.gov/Archives/edgar/data/1829247/000149315226011644/form10-k.htm">SEC.gov</a></li>
+    <li id="fn-9">Company website, bullfrogai.com, read December 31, 2026. <a href="https://bullfrogai.com/">bullfrogai.com</a></li>
+    <li id="fn-10">Press release, January 6, 2026: pancreatic cancer analysis presented at ASCO GI. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/77/bullfrog-ai-driven-precision-oncology-analytics-identifies-3x-increase-in-overall-survivability-in-patient-subgroups-through-key-biomarkers-in-pancreatic-cancer">Release</a></li>
+    <li id="fn-11">Press release, June 2, 2026: commercial leadership team. <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/86/bullfrog-ai-announces-new-commercial-leadership-team-to-execute-growth-strategy-for-its-integrated-pharma-ai-platform">Release</a></li>
+    <li id="fn-12">Board of directors, investor relations site. <a href="https://ir.bullfrogai.com/corporate-governance/board-of-directors">Page</a></li>
+    <li id="fn-13">Form 8-K filed December 4, 2026: reverse stock split effective November 30, 2026. <a href="https://www.sec.gov/Archives/edgar/data/1829247/000162828026077474/bfrg-20261130.htm">SEC.gov</a></li>
+    <li id="fn-14">Form 8-K filed December 15, 2026, and press release of the same date: Nasdaq minimum bid price compliance. <a href="https://www.sec.gov/Archives/edgar/data/1829247/000162828026079325/bfrg-20261214.htm">SEC.gov</a> <a href="https://ir.bullfrogai.com/news-events/press-releases/detail/95/bullfrog-ai-regains-compliance-with-nasdaq-minimum-bid-price-requirement">Release</a></li>
+    <li id="fn-15">Analyst coverage, investor relations site. <a href="https://ir.bullfrogai.com/stock-data/analyst-coverage">Page</a></li>
+    <li id="fn-16">Frequently asked questions, investor relations site. <a href="https://ir.bullfrogai.com/company-information/faq">Page</a></li>
+  </ol>
+</div>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official BullFrog AI investor relations website. It is not affiliated with, endorsed by, or maintained by BullFrog AI Holdings, Inc. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://ir.bullfrogai.com/">ir.bullfrogai.com</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the company's ability to obtain additional financing and to continue as a going concern, about which its Form 10-Q for the quarter ended September 30, 2026 says there is substantial doubt; customer decisions, including whether engagements are expanded or pipeline opportunities become agreements; continued listing on Nasdaq; scientific and technical uncertainties in AI-based drug discovery; and contractual and intellectual property rights. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This page shows no share quote. Figures are from BullFrog AI's Form 10-K for 2025, its Form 10-Q for the quarter ended September 30, 2026, its December 29, 2026 corporate presentation and its press releases through that date.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
